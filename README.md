@@ -1,186 +1,118 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:00F5FF,40:0077FF,70:003399,100:001B44&text=Mustafa%20Hasan&fontSize=60&fontColor=FFFFFF&animation=twinkling&fontAlignY=38&desc=Cybersecurity%20%7C%20IT%20Operations%20%7C%20Automation&descAlignY=58"/>
-
-<br>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&pause=1200&color=00E5FF&center=true&vCenter=true&width=1000&lines=Applied+Cybersecurity+%26+Information+Technology;Cybersecurity+Engineer+Intern;Network+Defense+%7C+Security+Operations;Linux+%7C+Python+%7C+Java+%7C+MySQL;Building+Secure+and+Reliable+Systems"/>
-
-<br>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:00F5FF,40:0077FF,70:003399,100:001B44&text=Mustafa%20Hasan&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=Cybersecurity%20%7C%20Cloud%20%7C%20Technology%20Operations&descAlignY=58" alt="Mustafa Hasan — Cybersecurity, Cloud, and Technology Operations" />
 
 <a href="https://mhasaniit.github.io/Mustafa-Hasan-Portfolio/">
-<img src="https://img.shields.io/badge/🌐_Portfolio-Visit_Website-00C2FF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Portfolio-Visit_Website-00C2FF?style=for-the-badge" alt="Visit my portfolio" />
 </a>
-
-<a href="https://linkedin.com/in/mustafahasaniit">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<a href="https://www.linkedin.com/in/mustafahasaniit/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
 </a>
-
-<img src="https://komarev.com/ghpvc/?username=mhasaniit&label=Profile+Views&style=for-the-badge"/>
-
-</div>
-
----
-
-# 👋 About Me
-
-I am an **Applied Cybersecurity & Information Technology** student at **Illinois Institute of Technology** with interests in cybersecurity, enterprise infrastructure, security operations, networking, Linux administration, and automation.
-
-My experience spans security-focused network design, vulnerability identification, IT workflows, software development, robotics leadership, and hands-on technical problem solving. I enjoy building solutions that improve security, reliability, and operational efficiency.
-
-**Currently seeking cybersecurity, IT operations, and infrastructure-focused internship opportunities.**
-
----
-
-## 🌐 Portfolio
-
-**View my complete portfolio:**
-
-🔗 **https://mhasaniit.github.io/Mustafa-Hasan-Portfolio/**
-
----
-
-# 💻 Technical Skills
-
-### Languages & Technologies
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=java,python,cpp,mysql,html,css,js,linux,ubuntu,git,github,vscode,arduino"/>
-</p>
-
-### Areas of Focus
-
-* Cybersecurity
-* Security Operations
-* Network Defense
-* Vulnerability Management
-* Linux Administration
-* IT Operations
-* Infrastructure Support
-* Automation
-* Software Development
-
----
-
-# 🎓 Education
-
-### Illinois Institute of Technology
-
-**Bachelor of Science**
-Applied Cybersecurity & Information Technology
-
----
-
-# 💼 Experience
-
-## Cybersecurity Engineer Intern
-
-**Grupo Eloria** | May 2026 – Present
-
-* Assisted with implementing enterprise security controls and monitoring solutions
-* Supported vulnerability identification and remediation initiatives
-* Worked with security technologies to strengthen organizational defenses
-* Contributed to security operations and network security activities
-
----
-
-## Fulfillment Associate
-
-**Amazon Fulfillment Center** | May 2026 – Present
-
-* Utilized technology systems and handheld devices to support logistics operations
-* Maintained inventory accuracy and workflow efficiency across multiple systems
-* Identified and resolved operational discrepancies while meeting performance targets
-* Worked effectively in a fast-paced, process-driven environment
-
----
-
-## VP of Education
-
-**IIT Robotics** | Nov 2024 – Dec 2025
-
-* Led robotics education initiatives and technical workshops
-* Mentored students in programming, engineering, and automation concepts
-* Organized hands-on STEM learning experiences and collaborative projects
-
----
-
-# 🚀 Featured Projects
-
-## 🔐 Secure Hybrid Enterprise Network Design
-
-* Architected a CMMC 2.0 Level 2 and NIST SP 800-171 compliant hybrid enterprise network
-* Integrated Azure AD and Microsoft Sentinel SIEM
-* Implemented Zero Trust architecture principles
-* Designed VLAN segmentation, IDS/IPS protections, MFA, VPN access, and secure DMZ architecture
-
----
-
-## 🎫 IT Trouble Ticket Management System
-
-**Java • MySQL • JDBC**
-
-* Developed a Java-based IT ticket management system with MySQL integration
-* Implemented ticket lifecycle management including creation, assignment, tracking, and resolution
-* Applied object-oriented design principles and JDBC database connectivity
-
----
-
-## 🐧 Linux Administration Projects
-
-* File analysis using Linux command-line utilities
-* Regular expression and text-processing exercises using grep and egrep
-* Practical system administration and troubleshooting workflows
-
----
-
-## 🤖 Osoyoo Line-Following Robot
-
-**Arduino • C++**
-
-* Designed and programmed an autonomous line-following robot
-* Integrated sensors and motor control logic
-* Achieved a 97% success rate and fastest competition completion time of 27 seconds
-
----
-
-# 🎯 Current Focus
-
-* Security Operations
-* Network Security
-* Linux Administration
-* Infrastructure & Systems
-* Cloud Security Fundamentals
-* Automation & Scripting
-
----
-
-# 📫 Connect With Me
-
-<p align="center">
-
-<a href="https://mhasaniit.github.io/Mustafa-Hasan-Portfolio/">
-<img src="https://img.shields.io/badge/Portfolio-Visit_Website-00C2FF?style=for-the-badge"/>
-</a>
-
-<a href="https://linkedin.com/in/mustafahasaniit">
-<img src="https://img.shields.io/badge/LinkedIn-Mustafa_Hasan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:mhasan14@hawk.illinoistech.edu">
-<img src="https://img.shields.io/badge/University_Email-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white"/>
-</a>
-
 <a href="mailto:hasanmustafa1605@gmail.com">
-<img src="https://img.shields.io/badge/Personal_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-Get_in_Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Mustafa" />
 </a>
 
-</p>
-
----
-
-<div align="center">
-
-### Securing Systems • Supporting Operations • Building With Purpose
-
 </div>
+
+## About Me
+
+I'm an **Applied Cybersecurity & Information Technology** student at **Illinois Institute of Technology**, graduating in **May 2028**. My experience includes AWS security monitoring, secure API integration, AI governance, application development, and troubleshooting enterprise workflows.
+
+I enjoy understanding how systems work, identifying problems, and building practical solutions that improve security and reliability. I'm seeking **Summer 2027 information technology internships in cybersecurity, cloud computing, or technology operations**.
+
+## Technical Skills
+
+| Area | Skills and tools |
+| --- | --- |
+| Programming and databases | Java, Python, C++, SQL, MySQL, JavaScript, HTML, CSS |
+| Cloud and security | AWS core services, cloud security, IAM, Azure AD, Microsoft Sentinel SIEM, authentication, access controls |
+| Networking | Network defense, VPNs, Zero Trust, VLAN segmentation, firewalls, IDS/IPS |
+| Development and systems | Linux, Ubuntu, command line, GitHub, GitLab, VS Code, Eclipse IDE, JDBC, testing and debugging |
+| Productivity | Microsoft Office, Salesforce, technical documentation |
+
+## Education
+
+**Illinois Institute of Technology**  
+Bachelor of Science in Applied Cybersecurity & Information Technology  
+**Expected graduation — May 2028**
+
+## Experience
+
+### Forge Student Intern
+**Chicago Lead | Remote**  
+**October 2026 – Present**
+
+- Collaborate with CGI on a Northwestern FORGE capstone focused on consistent AI approval, deployment, and monitoring.
+- Help define AI risk tiers, approval workflows, and control ownership to make oversight decisions traceable.
+- Plan testing across 10+ machine learning, generative AI, and agentic AI use cases, with a target of at least 80% reviewer agreement.
+
+### Amazon Operations Associate
+**Amazon Fresh, Norridge, IL | Amazon Fulfillment Center, Skokie, IL**  
+**October 2025 – Present**
+
+- Fulfill online orders using warehouse management systems, RF scanners, and barcode tools to verify items and support accurate fulfillment.
+- Receive, sort, stage, and ship inventory across inbound, outbound, and dispatch operations.
+- Resolve order, return, and workflow exceptions in enterprise systems to maintain accurate inventory records.
+
+### AWS Global University Program Representative
+**NEXT GEN TEAM | On behalf of Amazon Web Services**  
+**September 2026 – November 2026**
+
+- Met the program target of 250 AWS Builder Center sign-ups through peer outreach on campus.
+- Led 2 student sessions, hosted 2 tabling events, and made 7 class announcements to introduce students to AWS resources.
+- Published 12 social posts and submitted weekly activity reports to broaden outreach and track program progress.
+
+### Cybersecurity Engineering Intern
+**Eloria (Grupo Eloria) | Remote**  
+**May 2026 – September 2026**
+
+- Implemented security controls, monitored AWS and network environments, and analyzed findings to support IAM, compliance, and vulnerability remediation.
+- Developed API integrations with authentication, authorization, and access controls to automate secure data exchange.
+- Was selected to support solutions architecture and UI/UX optimization for CREO Connect v1.0 alongside product and engineering teams.
+
+## Project Experience
+
+### Secure Hybrid Enterprise Network Design
+**May 2026 | Azure AD, Microsoft Sentinel SIEM, Network Security**
+
+- Designed a secure hybrid network for a defense contractor handling controlled unclassified information (CUI), addressing CMMC 2.0 Level 2 and NIST SP 800-171 requirements.
+- Connected on-premises systems to Azure AD and Microsoft Sentinel SIEM through an encrypted VPN for secure access and monitoring.
+- Designed Zero Trust controls using VLAN segmentation, high-availability firewalls, dual-ISP failover, a DMZ, IDS/IPS, a bastion host, and MFA-enforced VPN access.
+
+### IT Trouble Ticket Management System
+**May 2026 | Java, MySQL, JDBC**
+
+- Built an application to manage ticket creation, assignment, status tracking, and resolution using Java and MySQL with JDBC connectivity.
+- Applied encapsulation, inheritance, and polymorphism to support a modular, maintainable application design.
+- Tested and debugged Java and MySQL workflows in Eclipse to verify accurate data persistence and reliable ticket tracking.
+
+### Linux File Viewing and Text Analysis
+**October 2025 | Linux, Command Line**
+
+- Used `cat`, `tac`, `head`, `tail`, and `od` to inspect and compare text data and configuration files.
+- Reviewed `/etc/hosts` and `/etc/services` using line numbers, reverse-order views, and selected sections.
+- Used `file` and `strings` to identify the `/bin/nice` executable and inspect readable binary content.
+
+## Certifications and Training
+
+- **AWS Academy Graduate — Cloud Security Foundations Training Badge** | July 2026
+- **AWS Academy Graduate — Cloud Foundations Training Badge** | March 2026
+- **DrupalCon CMS Fundamentals Certification** | March 2026
+- **uCertify CompTIA Preparation Course Certification** | December 2025
+
+## Leadership and Volunteering
+
+### Vice President of Education
+**Illinois Tech Robotics**  
+**November 2024 – December 2025**
+
+- Built organizational knowledge through alumni outreach, history logs, project records, and workshops.
+- Led workshops on robotics, programming, and engineering design to build technical and teamwork skills.
+- Maintained structured project archives and documentation to preserve knowledge for future teams.
+
+## Connect
+
+- [Portfolio](https://mhasaniit.github.io/Mustafa-Hasan-Portfolio/)
+- [LinkedIn](https://www.linkedin.com/in/mustafahasaniit/)
+- [Personal email](mailto:hasanmustafa1605@gmail.com)
+- [University email](mailto:mhasan14@hawk.illinoistech.edu)
