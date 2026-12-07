@@ -38,14 +38,6 @@ Bachelor of Science in Applied Cybersecurity & Information Technology
 
 ## Experience
 
-### Forge Student Intern
-**Chicago Lead | Remote**  
-**October 2026 – Present**
-
-- Collaborate with CGI on a Northwestern FORGE capstone focused on consistent AI approval, deployment, and monitoring.
-- Help define AI risk tiers, approval workflows, and control ownership to make oversight decisions traceable.
-- Plan testing across 10+ machine learning, generative AI, and agentic AI use cases, with a target of at least 80% reviewer agreement.
-
 ### Amazon Operations Associate
 **Amazon Fresh, Norridge, IL | Amazon Fulfillment Center, Skokie, IL**  
 **October 2025 – Present**
@@ -53,6 +45,14 @@ Bachelor of Science in Applied Cybersecurity & Information Technology
 - Fulfill online orders using warehouse management systems, RF scanners, and barcode tools to verify items and support accurate fulfillment.
 - Receive, sort, stage, and ship inventory across inbound, outbound, and dispatch operations.
 - Resolve order, return, and workflow exceptions in enterprise systems to maintain accurate inventory records.
+
+### Forge Student Intern
+**Chicago Lead | Remote**  
+**October 2026 – December 2026**
+
+- Collaborated with CGI on a Northwestern FORGE capstone focused on consistent AI approval, deployment, and monitoring.
+- Helped define AI risk tiers, approval workflows, and control ownership to make oversight decisions traceable.
+- Planned testing across 10+ machine learning, generative AI, and agentic AI use cases, with a target of at least 80% reviewer agreement.
 
 ### AWS Global University Program Representative
 **NEXT GEN TEAM | On behalf of Amazon Web Services**  
